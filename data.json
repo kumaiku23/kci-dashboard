@@ -1,8 +1,8 @@
 {
   "title": "Weekly Market Pressure Gauge",
-  "date": "December 3, 2026",
+  "date": "December 4, 2026",
   "composite": {
-    "stressScore": 9.5,
+    "stressScore": 9.4,
     "opportunityScore": 9.2,
     "regime": "Late Cycle",
     "regimeTrend": "Stable",
@@ -12,7 +12,7 @@
   "stressDrivers": [
     {
       "label": "Rates",
-      "value": 9.5
+      "value": 9.4
     },
     {
       "label": "Liquidity",
@@ -40,7 +40,7 @@
     "stress": [
       8,
       8.5,
-      9.5
+      9.4
     ],
     "opportunity": [
       7.1,
@@ -219,7 +219,7 @@
         "label": "Stress / Pressure",
         "d90": 8,
         "d30": 8.5,
-        "today": 9.5,
+        "today": 9.4,
         "goodWhenUp": false
       },
       {
@@ -233,7 +233,7 @@
         "label": "Treasury Stress",
         "d90": 7.8,
         "d30": 8.8,
-        "today": 9.5,
+        "today": 9.4,
         "goodWhenUp": false
       },
       {
@@ -263,19 +263,19 @@
         "label": "US 10Y (%)",
         "d90": 4.26,
         "d30": 4.66,
-        "today": 5.09
+        "today": 5.01
       },
       {
         "label": "US 30Y (%)",
         "d90": 4.77,
         "d30": 5.14,
-        "today": 5.42
+        "today": 5.38
       },
       {
         "label": "Japan 10Y (%)",
         "d90": 2.25,
         "d30": 2.79,
-        "today": 2.73
+        "today": 2.76
       }
     ],
     "credit": [
@@ -432,6 +432,6 @@
       }
     ]
   },
-  "takeaway": "As of Thursday, December 3, 2026, headline pressures remain elevated. The U.S. 10Y is hovering near ~5.08–5.09% and the 30Y around ~5.42%. Brent crude trades in the mid‑$90s/bbl, and gold remains in the mid‑$3,600s/oz. Japan’s 10Y JGB sits near ~2.73% as normalization keeps term premia positive. U.S. high‑yield OAS is roughly ~350–355 bps—still relatively contained versus history—even as mega‑cap/AI leadership stays narrow. No new systemic shock is identified today; the late‑cycle, fragile regime persists—keep liquidity high, parse this week’s data into Friday’s labor report (December 4), and stay ready for forced‑selling opportunities in duration‑sensitive assets.",
+  "takeaway": "As of Friday, December 4, 2026, headline pressures remain very elevated but eased slightly after a weaker U.S. jobs report (−6k payrolls). The U.S. 10Y slipped to ~5.01% and the 30Y to ~5.38%. Brent crude is near the low‑$90s/bbl (~$91–92), and gold trades in the high‑$3,700s/oz. Japan’s 10Y JGB hovers around ~2.76% amid ongoing normalization and firm term premia. U.S. high‑yield OAS is roughly ~350–355 bps—still relatively contained versus history—even as mega‑cap/AI leadership stays narrow. No new systemic shock is identified today; the late‑cycle, fragile regime persists—keep liquidity high into next week’s Fed decision (Wednesday, December 9), and stay ready for forced‑selling opportunities in duration‑sensitive assets.",
   "disclosure": "This report is provided for informational and educational purposes only and does not constitute investment advice, a recommendation, or an offer or solicitation to buy or sell any security or financial instrument. The scores, signals, ratings, and opinions expressed reflect subjective judgment as of the date shown, are subject to change without notice, and are not guaranteed as to accuracy, completeness, or timeliness. Data is drawn from sources believed to be reliable but has not been independently verified. Past performance is not indicative of future results. All investments involve risk, including the possible loss of principal. Readers should conduct their own due diligence and consult a qualified financial, legal, or tax professional before making any investment decision. Kuma Capital Investments, Inc. accepts no liability for any loss or damage arising from the use of this material."
 }
