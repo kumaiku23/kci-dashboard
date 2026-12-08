@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-04T14:42:49-08:00",
+  "lastRun": "2026-12-07T20:35:19-08:00",
   "status": "success",
-  "reportDate": "December 4, 2026",
+  "reportDate": "December 7, 2026",
   "stressScore": 9.4,
   "opportunityScore": 9.2,
-  "commit": "a23ef0a0b82b3ff151ac2ff45d054b8c831a481c",
-  "historyFile": "history/2026-12-04.json",
-  "pdfFile": "market-pressure-gauge-2026-12-04.pdf",
+  "commit": "e40d15333f914911fa3087a9efdbbfe937d985f2",
+  "historyFile": "history/2026-12-07.json",
+  "pdfFile": "market-pressure-gauge-2026-12-07.pdf",
   "driveUploadStatus": "skipped"
 }
