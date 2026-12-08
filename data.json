@@ -1,6 +1,6 @@
 {
   "title": "Weekly Market Pressure Gauge",
-  "date": "December 4, 2026",
+  "date": "December 7, 2026",
   "composite": {
     "stressScore": 9.4,
     "opportunityScore": 9.2,
@@ -52,7 +52,7 @@
     {
       "label": "Treasury Yields",
       "status": "red",
-      "trend": "up"
+      "trend": "flat"
     },
     {
       "label": "Japanese Yields",
@@ -67,7 +67,7 @@
     {
       "label": "Oil",
       "status": "orange",
-      "trend": "up"
+      "trend": "down"
     },
     {
       "label": "Gold",
@@ -269,13 +269,13 @@
         "label": "US 30Y (%)",
         "d90": 4.77,
         "d30": 5.14,
-        "today": 5.38
+        "today": 5.37
       },
       {
         "label": "Japan 10Y (%)",
         "d90": 2.25,
         "d30": 2.79,
-        "today": 2.76
+        "today": 2.79
       }
     ],
     "credit": [
@@ -432,6 +432,6 @@
       }
     ]
   },
-  "takeaway": "As of Friday, December 4, 2026, headline pressures remain very elevated but eased slightly after a weaker U.S. jobs report (−6k payrolls). The U.S. 10Y slipped to ~5.01% and the 30Y to ~5.38%. Brent crude is near the low‑$90s/bbl (~$91–92), and gold trades in the high‑$3,700s/oz. Japan’s 10Y JGB hovers around ~2.76% amid ongoing normalization and firm term premia. U.S. high‑yield OAS is roughly ~350–355 bps—still relatively contained versus history—even as mega‑cap/AI leadership stays narrow. No new systemic shock is identified today; the late‑cycle, fragile regime persists—keep liquidity high into next week’s Fed decision (Wednesday, December 9), and stay ready for forced‑selling opportunities in duration‑sensitive assets.",
+  "takeaway": "As of Monday, December 7, 2026, headline pressures remain very elevated with long-end U.S. yields hovering near cycle highs (10Y ~5.00–5.01%, 30Y ~5.37%). Brent crude is just under $90/bbl (~$89–90), and gold holds in the high‑$3,700s/oz (~$3,760–3,790). Japan’s 10Y JGB is around ~2.79% as normalization continues. U.S. high‑yield OAS is roughly ~350–355 bps—still contained versus history—even as equity leadership stays narrow. No new systemic shock is identified today; the late‑cycle, fragile regime persists—keep liquidity high into Wednesday’s Fed decision (December 9) and stay ready for forced‑selling opportunities in duration‑sensitive assets.",
   "disclosure": "This report is provided for informational and educational purposes only and does not constitute investment advice, a recommendation, or an offer or solicitation to buy or sell any security or financial instrument. The scores, signals, ratings, and opinions expressed reflect subjective judgment as of the date shown, are subject to change without notice, and are not guaranteed as to accuracy, completeness, or timeliness. Data is drawn from sources believed to be reliable but has not been independently verified. Past performance is not indicative of future results. All investments involve risk, including the possible loss of principal. Readers should conduct their own due diligence and consult a qualified financial, legal, or tax professional before making any investment decision. Kuma Capital Investments, Inc. accepts no liability for any loss or damage arising from the use of this material."
 }
