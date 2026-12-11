@@ -1,6 +1,6 @@
 {
   "title": "Weekly Market Pressure Gauge",
-  "date": "December 10, 2026",
+  "date": "December 11, 2026",
   "composite": {
     "stressScore": 9.4,
     "opportunityScore": 9.2,
@@ -52,7 +52,7 @@
     {
       "label": "Treasury Yields",
       "status": "red",
-      "trend": "flat"
+      "trend": "down"
     },
     {
       "label": "Japanese Yields",
@@ -67,7 +67,7 @@
     {
       "label": "Oil",
       "status": "orange",
-      "trend": "flat"
+      "trend": "down"
     },
     {
       "label": "Gold",
@@ -263,7 +263,7 @@
         "label": "US 10Y (%)",
         "d90": 4.26,
         "d30": 4.66,
-        "today": 4.95
+        "today": 4.92
       },
       {
         "label": "US 30Y (%)",
@@ -275,7 +275,7 @@
         "label": "Japan 10Y (%)",
         "d90": 2.25,
         "d30": 2.79,
-        "today": 2.72
+        "today": 2.69
       }
     ],
     "credit": [
@@ -432,6 +432,6 @@
       }
     ]
   },
-  "takeaway": "As of Thursday, December 10, 2026, headline pressures remain very elevated following yesterday’s 25 bp Fed hike to 4.00%–4.25%. Long-end U.S. yields are still near cycle highs (10Y ~4.9%–5.0%, 30Y ~5.3%–5.4%). Brent crude is trading roughly $88–$90/bbl, and gold remains in the high‑$3,700s/oz. Japan’s 10Y JGB is ~2.7% as normalization continues. U.S. high‑yield OAS is holding near ~350–360 bps—still contained versus history—even as equity leadership stays narrow. No new systemic shock beyond the anticipated Fed hike; the late‑cycle, fragile regime persists—stay liquid and be ready for forced‑selling opportunities in duration‑sensitive assets.",
+  "takeaway": "As of Friday, December 11, 2026, headline pressures remain very elevated following Wednesday’s 25 bp Fed hike to a 4.00%–4.25% target range. Long-end U.S. yields have eased a touch from intraweek peaks (10Y ~4.9%–5.0%, 30Y ~5.3%–5.4%). Brent crude is softer into the weekend—roughly mid‑$80s to high‑$80s per barrel after a sharp daily drop—while gold trades in the mid‑$3,600s to high‑$3,700s/oz. Japan’s 10Y JGB remains near ~2.7% as normalization continues. U.S. high‑yield OAS is holding near ~350–360 bps—still contained versus history—even as equity leadership stays narrow and post‑CPI volatility remains elevated. No new systemic shock beyond the anticipated Fed move and data volatility; the late‑cycle, fragile regime persists—stay liquid and be ready for forced‑selling opportunities in duration‑sensitive assets.",
   "disclosure": "This report is provided for informational and educational purposes only and does not constitute investment advice, a recommendation, or an offer or solicitation to buy or sell any security or financial instrument. The scores, signals, ratings, and opinions expressed reflect subjective judgment as of the date shown, are subject to change without notice, and are not guaranteed as to accuracy, completeness, or timeliness. Data is drawn from sources believed to be reliable but has not been independently verified. Past performance is not indicative of future results. All investments involve risk, including the possible loss of principal. Readers should conduct their own due diligence and consult a qualified financial, legal, or tax professional before making any investment decision. Kuma Capital Investments, Inc. accepts no liability for any loss or damage arising from the use of this material."
 }
